@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|c:\\users\\alanp\\documents\\ultimo proyecto dermatologica\\codigo login y registro\\alma\\server.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|solutionrelative:server.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|c:\\users\\alanp\\documents\\ultimo proyecto dermatologica\\codigo login y registro\\alma\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|solutionrelative:.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|c:\\users\\alanp\\documents\\ultimo proyecto dermatologica\\codigo login y registro\\alma\\routes\\auth.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|solutionrelative:routes\\auth.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|c:\\users\\alanp\\documents\\ultimo proyecto dermatologica\\codigo login y registro\\alma\\frontend\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|solutionrelative:frontend\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|c:\\users\\alanp\\documents\\ultimo proyecto dermatologica\\codigo login y registro\\alma\\frontend\\register.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|solutionrelative:frontend\\register.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|c:\\users\\alanp\\documents\\ultimo proyecto dermatologica\\codigo login y registro\\alma\\frontend\\register.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|solutionrelative:frontend\\register.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|c:\\users\\alanp\\documents\\ultimo proyecto dermatologica\\codigo login y registro\\alma\\frontend\\login.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|solutionrelative:frontend\\login.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|c:\\users\\alanp\\documents\\ultimo proyecto dermatologica\\codigo login y registro\\alma\\frontend\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|solutionrelative:frontend\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|c:\\users\\alanp\\documents\\ultimo proyecto dermatologica\\codigo login y registro\\alma\\config\\db.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|solutionrelative:config\\db.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|c:\\users\\alanp\\documents\\ultimo proyecto dermatologica\\codigo login y registro\\alma\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{15B77B18-CA6D-DBEF-C61B-D98F219EE113}|Alma.esproj|solutionrelative:package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": ".env",
+              "DocumentMoniker": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\.env",
+              "RelativeDocumentMoniker": ".env",
+              "ToolTip": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\.env",
+              "RelativeToolTip": ".env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-05T01:15:05.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "db.js",
+              "DocumentMoniker": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\config\\db.js",
+              "RelativeDocumentMoniker": "config\\db.js",
+              "ToolTip": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\config\\db.js",
+              "RelativeToolTip": "config\\db.js",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-05T01:08:45.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "server.js",
+              "DocumentMoniker": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\server.js",
+              "RelativeDocumentMoniker": "server.js",
+              "ToolTip": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\server.js",
+              "RelativeToolTip": "server.js",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAACoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-05T01:03:54.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "auth.js",
+              "DocumentMoniker": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\routes\\auth.js",
+              "RelativeDocumentMoniker": "routes\\auth.js",
+              "ToolTip": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\routes\\auth.js",
+              "RelativeToolTip": "routes\\auth.js",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAACgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-05T01:08:54.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "register.js",
+              "DocumentMoniker": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\frontend\\register.js",
+              "RelativeDocumentMoniker": "frontend\\register.js",
+              "ToolTip": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\frontend\\register.js",
+              "RelativeToolTip": "frontend\\register.js",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAowE4AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-05T01:01:51.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "register.html",
+              "DocumentMoniker": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\frontend\\register.html",
+              "RelativeDocumentMoniker": "frontend\\register.html",
+              "ToolTip": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\frontend\\register.html",
+              "RelativeToolTip": "frontend\\register.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-05T00:56:04.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "package.json",
+              "DocumentMoniker": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\package.json",
+              "RelativeDocumentMoniker": "package.json",
+              "ToolTip": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\package.json",
+              "RelativeToolTip": "package.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-05T00:44:31.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "login.js",
+              "DocumentMoniker": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\frontend\\login.js",
+              "RelativeDocumentMoniker": "frontend\\login.js",
+              "ToolTip": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\frontend\\login.js",
+              "RelativeToolTip": "frontend\\login.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-03T23:58:03.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "styles.css",
+              "DocumentMoniker": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\frontend\\styles.css",
+              "RelativeDocumentMoniker": "frontend\\styles.css",
+              "ToolTip": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\frontend\\styles.css",
+              "RelativeToolTip": "frontend\\styles.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-03T23:57:56.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "login.html",
+              "DocumentMoniker": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\frontend\\login.html",
+              "RelativeDocumentMoniker": "frontend\\login.html",
+              "ToolTip": "C:\\Users\\alanp\\Documents\\Ultimo proyecto Dermatologica\\Codigo login y registro\\Alma\\frontend\\login.html",
+              "RelativeToolTip": "frontend\\login.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-03T22:21:06.406Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

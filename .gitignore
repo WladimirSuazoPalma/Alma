@@ -1,0 +1,9 @@
+# Archivo de variables de entorno
+.env
+
+# Dependencias (carpeta de paquetes de Node)
+node_modules/
+
+# Archivos de log
+*.log
+npm-debug.log*
